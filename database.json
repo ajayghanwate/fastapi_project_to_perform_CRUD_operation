@@ -1,0 +1,194 @@
+{
+  "books": [
+    {
+      "id": 1,
+      "title": "Python for Data Science",
+      "author": "John Doe",
+      "price": 450.0,
+      "stock": 10,
+      "year": 2022
+    },
+    {
+      "id": 2,
+      "title": "Machine Learning Basics",
+      "author": "Jane Smith",
+      "price": 600.0,
+      "stock": 5,
+      "year": 2021
+    },
+    {
+      "id": 3,
+      "title": "Deep Learning with TensorFlow",
+      "author": "Andrew Ng",
+      "price": 750.0,
+      "stock": 8,
+      "year": 2023
+    },
+    {
+      "id": 4,
+      "title": "Data Structures in Python",
+      "author": "Mark Lee",
+      "price": 500.0,
+      "stock": 12,
+      "year": 2020
+    },
+    {
+      "id": 5,
+      "title": "FastAPI in Action",
+      "author": "Alex Kim",
+      "price": 550.0,
+      "stock": 7,
+      "year": 2022
+    },
+    {
+      "id": 6,
+      "title": "Statistics for Data Science",
+      "author": "Emily Brown",
+      "price": 400.0,
+      "stock": 15,
+      "year": 2019
+    },
+    {
+      "id": 7,
+      "title": "Cloud Computing Essentials",
+      "author": "David White",
+      "price": 650.0,
+      "stock": 9,
+      "year": 2021
+    },
+    {
+      "id": 8,
+      "title": "C++ for Beginners",
+      "author": "Michael Johnson",
+      "price": 300.0,
+      "stock": 20,
+      "year": 2018
+    },
+    {
+      "id": 9,
+      "title": "Artificial Intelligence Fundamentals",
+      "author": "Sophia Green",
+      "price": 700.0,
+      "stock": 6,
+      "year": 2023
+    },
+    {
+      "id": 10,
+      "title": "Big Data Analytics",
+      "author": "Chris Brown",
+      "price": 800.0,
+      "stock": 4,
+      "year": 2020
+    }
+  ],
+  "customers": [
+    {
+      "id": 1,
+      "name": "Ajay Ghanwate",
+      "email": "ajay@example.com",
+      "phone": "9876543210",
+      "address": "Nagpur, India"
+    },
+    {
+      "id": 2,
+      "name": "Rahul Sharma",
+      "email": "rahul.sharma@gmail.com",
+      "phone": "9123456789",
+      "address": "Pune, India"
+    },
+    {
+      "id": 3,
+      "name": "Priya Patel",
+      "email": "priya.patel@yahoo.com",
+      "phone": "9988776655",
+      "address": "Mumbai, India"
+    },
+    {
+      "id": 4,
+      "name": "Karan Verma",
+      "email": "karan.verma@outlook.com",
+      "phone": "9876501234",
+      "address": "Delhi, India"
+    },
+    {
+      "id": 5,
+      "name": "Ananya Roy",
+      "email": "ananya.roy@gmail.com",
+      "phone": "9786543210",
+      "address": "Kolkata, India"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customer_id": 1,
+      "items": [
+        {
+          "book_id": 1,
+          "quantity": 2
+        }
+      ],
+      "total": 900.0
+    },
+    {
+      "id": 2,
+      "customer_id": 2,
+      "items": [
+        {
+          "book_id": 3,
+          "quantity": 1
+        },
+        {
+          "book_id": 5,
+          "quantity": 2
+        }
+      ],
+      "total": 1850.0
+    },
+    {
+      "id": 3,
+      "customer_id": 3,
+      "items": [
+        {
+          "book_id": 2,
+          "quantity": 1
+        },
+        {
+          "book_id": 6,
+          "quantity": 3
+        }
+      ],
+      "total": 1800.0
+    },
+    {
+      "id": 4,
+      "customer_id": 4,
+      "items": [
+        {
+          "book_id": 4,
+          "quantity": 2
+        },
+        {
+          "book_id": 7,
+          "quantity": 1
+        }
+      ],
+      "total": 1650.0
+    },
+    {
+      "id": 5,
+      "customer_id": 5,
+      "items": [
+        {
+          "book_id": 9,
+          "quantity": 1
+        },
+        {
+          "book_id": 10,
+          "quantity": 1
+        }
+      ],
+      "total": 1500.0
+    }
+  ]
+}
